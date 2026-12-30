@@ -1,9 +1,9 @@
 class Solution {
     public int[] sortedSquares(int[] nums) {
-        int n=nums.length;
         int left=0;
+        int n=nums.length;
         int right=n-1;
-        int[] res= new int[n];
+        int[] res=new int[n];
         int idx=n-1;
         while(left<=right){
             int leftsq=nums[left]*nums[left];
@@ -12,11 +12,10 @@ class Solution {
                 res[idx]=rightsq;
                 right--;
             }else{
-                res[idx]=leftsq;
-                left++;
+               res[idx]=leftsq;
+               left++;
             }
             idx--;
-
         }
         return res;
     }
